@@ -1,0 +1,8 @@
+{
+    "id": "snakesladders",
+    "name": "Snakes & Ladders",
+    "loadsBackend": false,
+    "entry": "/main.qml",
+    "canHaveMultipleFrontends": false,
+    "supportsScaling": true
+}
